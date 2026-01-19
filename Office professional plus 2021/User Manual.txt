@@ -1,0 +1,7 @@
+after extracting the files in the new folder, copy the file path and open cmd as administrator and paste 
+cd (the copied path)
+than paste the below text and press enter
+setup.exe /configure configuration.xml
+
+after downloading run the activator run as admin, wait few time and response the cmd , your office get activated successsfullyyy.
+Enjoyyyyyyyyyyyy
